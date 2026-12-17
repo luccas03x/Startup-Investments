@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://luccas03x.github.io/PSW-11/](https://luccas03x.github.io/Startup-Investments/)"><strong>🔗 Acesse a versão web</strong></a>
+  <a href="[(https://luccas03x.github.io/Startup-Investments/)]"><strong>🔗 Acesse a versão web</strong></a>
 </p>
 
 <p align="center">
