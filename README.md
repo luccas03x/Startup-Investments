@@ -41,20 +41,6 @@ Fiz esse projeto acompanhando as três aulas da **PSW 11**, evento do **Pythonan
   <img src="docs/ver-empresa.png" alt="Página da empresa para o investidor" width="49%">
 </p>
 
-## 📂 Organização das pastas
-
-```
-core/                     configurações e URLs principais
-usuarios/                 cadastro e login
-empresarios/              empresas, documentos, métricas e propostas recebidas
-investidores/             sugestões, propostas e contrato
-templates/
-  base.html               layout base com Bootstrap
-  partials/               barra de navegação
-  static/                 CSS e imagens de cada app
-aulas/                    resumo do que foi feito em cada aula
-```
-
 ## ▶️ Como executar
 
 ```bash
