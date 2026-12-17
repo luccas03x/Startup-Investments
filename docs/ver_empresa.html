@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>START.SE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/listar_empresas.css">
+    <link rel="stylesheet" href="css/empresa.css">
+    <link rel="stylesheet" href="css/usuarios.css">
+  </head>
+  <body data-page="ver_empresa">
+    <nav class="navbar navbar-expand-lg navbar-dark dark-color">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="sugestao.html">Marketplace</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="cadastrar_empresa.html">Quero captar</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="listar_empresas.html">Minhas empresas</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <br><br>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-7">
+                <div class="row">
+                    <div id="mensagens"></div>
+                    <div class="col-md-3">
+                        <img id="logo" class="foto-empresa" alt="">
+                    </div>
+                    <div class="col-md">
+                        <h3 id="nome"></h3>
+                        <span class="badge bg-primary" id="area"></span>
+                    </div>
+                    
+                </div>
+                <br><br>
+                <div class="progress" style="width: 80%">
+                    <div class="progress-bar bg-primary" id="barra_vendido"></div>
+                    <div class="progress-bar bg-success" id="barra_venda"></div>
+                </div>
+                <br>
+                <span id="aviso_sim"><span class="badge bg-success">V</span><span>&nbsp &nbsp A empresa já atingiu 80% do percentual captado, portanto seu investimento será concretizado.</span></span>
+                <span id="aviso_nao"><span class="badge bg-warning">x</span><span>&nbsp &nbsp Seu investimento será concretizado caso a empresa atinja pelo meno 80% do valor esperado até a data final.</span></span>
+                <hr>
+                <p id="descricao"></p>
+                <div class="col-md">
+                    <h5>Valuation esperado</h5>
+                    <span class="sub-fonte">Esperado: <span id="valuation"></span></span>
+                    <br>
+                    <br>
+                    <h5>Percentual</h5>
+                    <span class="sub-fonte">Total a venda: <span id="percentual_equity"></span>%</span>
+                    <br>
+                    <span class="sub-fonte">Disponivel à compra: <span id="percentual_disponivel"></span>%</span>
+                </div>
+                <br>
+                <span class="badge bg-warning" id="publico_alvo"></span>
+                <br><br>
+                <h4 style="color: #92D5EB">Indicadores |</h4>
+                
+                <div class="row">
+                    <div class="col-md-3" >
+                        <div class="dark-color" style="padding: 20px; text-align: center;">
+                            <h5>CAC</h5>
+                            <h6>R$ 200</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3" >
+                        <div class="dark-color" style="padding: 20px; text-align: center;">
+                            <h5>CAC</h5>
+                            <h6>R$ 200</h6>
+                        </div>
+                    </div>
+                    
+                  
+                </div>
+
+                <hr>
+                <form id="form">
+                <div class="row">
+                    <h4>Faça sua proposta</h4>
+                    <br><br>
+                    <div class="col-md">
+                            <input type="number" name="valor" class="form-control" placeholder="Valor para investir">
+                            <br>
+                            <input type="submit" class="btn btn-indigo-normal" value="Salvar">
+                    </div>
+                    <div class="col-md">
+                            <input type="number" name="percentual" class="form-control" placeholder="Percentual desejado">
+                    </div>
+                    
+                </div>
+                </form>
+            </div>
+            <div class="col-md-5 intereses-investimentos">
+                <video id="pitch" name='demo' controls width='100%'></video>
+
+                <hr>
+                <div id="documentos"></div>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

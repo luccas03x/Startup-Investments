@@ -5,7 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="docs/empresa.png" alt="Painel da empresa" width="800">
+  <a href="https://luccas03x.github.io/PSW-11/"><strong>🔗 Acesse a versão web</strong></a>
+</p>
+
+<p align="center">
+  <img src="docs/img/readme/empresa.png" alt="Painel da empresa" width="800">
 </p>
 
 ## 📌 Sobre
@@ -37,9 +41,15 @@ Fiz esse projeto acompanhando as três aulas da **PSW 11**, evento do **Pythonan
 - Assinatura do contrato com envio de selfie e RG
 
 <p align="center">
-  <img src="docs/login.png" alt="Tela de login" width="49%">
-  <img src="docs/ver-empresa.png" alt="Página da empresa para o investidor" width="49%">
+  <img src="docs/img/readme/login.png" alt="Tela de login" width="49%">
+  <img src="docs/img/readme/ver-empresa.png" alt="Página da empresa para o investidor" width="49%">
 </p>
+
+## 🌐 Versão web
+
+Como o GitHub Pages não roda Python, fiz uma versão do projeto que funciona só no navegador, na pasta [`docs/`](docs/). As telas são as mesmas do Django, e as regras das views foram passadas para JavaScript. Os dados ficam salvos no próprio navegador (`localStorage` e `IndexedDB`), então cada pessoa vê os seus.
+
+Ela já vem com algumas startups e propostas de exemplo. Para ver o painel do empresário, entre com **demo** / **123456**. Para fazer propostas como investidor, crie outra conta em "Não possuo uma conta".
 
 ## ▶️ Como executar
 
@@ -61,12 +71,26 @@ python manage.py runserver
 
 Depois acesse `http://127.0.0.1:8000/usuarios/cadastro/`.
 
+## 🔧 O que eu mudei nesta revisão
+
+Revisei o projeto antes de publicar e fiz estas mudanças em relação ao código das aulas:
+
+- **Corrigi a exclusão de documentos.** A view `excluir_dc` usava uma variável `empresa` que não existia e dava erro.
+- **Corrigi o envio de documentos sem arquivo.** A `add_doc` lia a extensão antes de checar se tinha arquivo e quebrava. Também passei a olhar a última parte do nome, para arquivos como `relatorio.final.pdf`.
+- **Arrumei o HTML de três formulários** (cadastro de empresa, métricas e proposta), que abriam numa `div` e fechavam em outra.
+- **Ajustei a barra de navegação.** O link "Marketplace" agora leva às sugestões de investimento, e acrescentei "Minhas empresas", porque não tinha como chegar na lista de empresas pelo menu.
+- **Refiz as imagens** do fundo do login e da foto de perfil, porque as originais não estão mais disponíveis.
+- **Criei a versão web** para o GitHub Pages, com dados de exemplo.
+
+Mantive como na aula os indicadores fixos (CAC) na página do investidor e o filtro da lista de empresas, que ficaram como `TODO`.
+
 ## 🛠️ Tecnologias
 
 - Python
 - Django 4.2
 - SQLite
 - HTML, CSS e Bootstrap 5
+- JavaScript (versão web)
 - Pillow
 
 ## 🧠 O que eu aprendi
@@ -84,4 +108,4 @@ Depois acesse `http://127.0.0.1:8000/usuarios/cadastro/`.
 
 ## 🙏 Créditos
 
-Esse é um projeto de estudo feito acompanhando as aulas da **PSW 11** do [**Pythonando**](https://pythonando.com.br/). A ideia, o layout, o CSS e o código são do material das aulas. As imagens de fundo e de perfil foram recriadas, porque as originais não estão mais disponíveis.
+Esse é um projeto de estudo feito acompanhando as aulas da **PSW 11** do [**Pythonando**](https://pythonando.com.br/). A ideia, o layout, o CSS e o código são do material das aulas. As imagens de fundo e de perfil foram recriadas, porque as originais não estão mais disponíveis. As startups de exemplo da versão web são fictícias.
