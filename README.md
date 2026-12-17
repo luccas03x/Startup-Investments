@@ -1,4 +1,4 @@
-<h1 align="center">START.SE — PSW 11</h1>
+<h1 align="center">Startup Investments</h1>
 
 <p align="center">
   Plataforma em Django que conecta startups que querem captar investimento a investidores, feita acompanhando a PSW 11 do Pythonando.
