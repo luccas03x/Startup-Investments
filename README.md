@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="[(https://luccas03x.github.io/Startup-Investments/)]"><strong>🔗 Acesse a versão web</strong></a>
+  <a href="https://luccas03x.github.io/Startup-Investments/"><strong>🔗 Acesse a versão web</strong></a>
 </p>
 
 <p align="center">
-  <img src="docs/img/readme/empresa.png" alt="Painel da empresa" width="800">
+  <img src="docs/img/readme/banner.jpg" alt="Prévia do site: o painel da empresa no computador e as páginas da empresa e das sugestões no celular" width="100%">
 </p>
 
 ## 📌 Sobre
