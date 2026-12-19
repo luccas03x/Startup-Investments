@@ -45,6 +45,15 @@ Fiz esse projeto acompanhando as três aulas da **PSW 11**, evento do **Pythonan
   <img src="docs/img/readme/ver-empresa.png" alt="Página da empresa para o investidor" width="49%">
 </p>
 
+## 🛠️ Tecnologias
+
+- Python
+- Django 4.2
+- SQLite
+- HTML, CSS e Bootstrap 5
+- JavaScript (versão web)
+- Pillow
+
 ## 🌐 Versão web
 
 Como o GitHub Pages não roda Python, fiz uma versão do projeto que funciona só no navegador, na pasta [`docs/`](docs/). As telas são as mesmas do Django, e as regras das views foram passadas para JavaScript. Os dados ficam salvos no próprio navegador (`localStorage` e `IndexedDB`), então cada pessoa vê os seus.
@@ -83,15 +92,6 @@ Revisei o projeto antes de publicar e fiz estas mudanças em relação ao códig
 - **Criei a versão web** para o GitHub Pages, com dados de exemplo.
 
 Mantive como na aula os indicadores fixos (CAC) na página do investidor e o filtro da lista de empresas, que ficaram como `TODO`.
-
-## 🛠️ Tecnologias
-
-- Python
-- Django 4.2
-- SQLite
-- HTML, CSS e Bootstrap 5
-- JavaScript (versão web)
-- Pillow
 
 ## 🧠 O que eu aprendi
 
